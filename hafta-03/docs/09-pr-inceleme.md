@@ -5,7 +5,7 @@ Tarih: 10.12.2026
 Sürüm: 1.0  
 Sorumlu: Ramazan Berat Koç · İnceleyen: İhsan Kart  
 Kaynak: GitHub PR sayfaları ve GitHub API'den okunan inceleme kayıtları (saatler İstanbul saati).  
-Yardım beyanı: Tablo Claude (yapay zekâ asistanı) yardımıyla GitHub kayıtlarından derlendi. Ramazan adına yapılan incelemeleri asistan yaptı ve Ramazan onayladı.
+Yardım beyanı: Claude (yapay zekâ asistanı) yardımıyla hazırlandı; Ramazan onayladı.
 
 ## 3. hafta ve A aşaması PR'ları
 

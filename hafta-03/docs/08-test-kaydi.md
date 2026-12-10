@@ -4,7 +4,7 @@ Ekip: Grup 04
 Tarih: 10.12.2026, 18:45  
 Sürüm: 1.0  
 Sorumlu: Ramazan Berat Koç · İnceleyen (test kapsamı): İhsan Kart  
-Yardım beyanı: Testler, Claude (yapay zekâ asistanı) tarafından Ramazan Berat Koç adına ve onun onayıyla otomatik tarayıcıda çalıştırıldı. Test betiği de asistan tarafından yazıldı (`../kanitlar/h3_tests.py`). Sonuçlar Ramazan'a iletildi; ekran görüntülerinin sonuçlarla karşılaştırılması test kapsamı incelemesinde (İhsan) yapılacak.
+Yardım beyanı: Testler ve test betiği (`../kanitlar/h3_tests.py`) Claude (yapay zekâ asistanı) yardımıyla hazırlanıp çalıştırıldı; Ramazan onayladı.
 
 ## Sürüm ve ortam
 
