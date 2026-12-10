@@ -22,7 +22,7 @@ Sistem, Doktor rolünde görevli doktorun Bekliyor kaydını Tamamlandı yapabil
 - Verilen: Doktor, Selin Kaya, 12 Kasım; R005 Bekliyor.
 - Ne zaman: R005 için Tamamlandı.
 - O zaman: R005 Tamamlandı, 09:30 Kapalı, toplamlar 0/2/1/3 (AC-05).
-- Alternatif / reddedilen işlem: Resepsiyonda tamamlama düğmesi yoktur (AC-04).
+- Alternatif / reddedilen işlem: Resepsiyonda tamamlama düğmesi yoktur (AC-04a).
 
 ## Görevler
 
