@@ -4,7 +4,7 @@ Ekip: Grup 04 — 3 kişi
 Tarih: 10.12.2026 (ilk sürüm 19.11.2026)  
 Sürüm: 0.2  
 Durum: Görev planı uygulandı. Katkı kaydı 10.12.2026 itibarıyla güncellendi: PR #7–#9 incelemelerinin kapsamı düzeltildi ve 3. hafta katkıları eklendi.  
-Yardım beyanı: Bu güncellemeyi Ramazan Berat Koç, Claude (yapay zekâ asistanı) yardımıyla hazırladı. Tablodaki olgular depodaki PR ve commit kayıtlarından alındı. Ramazan metni okuyup kendi hesabından yükledi; inceleyen Metin Efe Uğur'dur.
+Yardım beyanı: Claude (yapay zekâ asistanı) yardımıyla hazırlandı; Ramazan okudu, Metin inceledi.
 
 Buradaki görevler **ekip üyelerinin çalışma sorumluluklarıdır**. Uygulamadaki Hasta, Resepsiyon ve Doktor rolleriyle ilgisi yoktur. Sorumlu kişi işi takip eder, ama diğerleri de katkı verir. Herkes kendi katkısını sözlü olarak açıklayabilmelidir.
 
