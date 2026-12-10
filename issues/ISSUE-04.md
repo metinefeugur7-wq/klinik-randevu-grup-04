@@ -21,7 +21,7 @@ Sistem, Resepsiyon ve Doktor rollerinde seçili doktor ve tarihin bütün kayıt
 
 - Verilen: Resepsiyon, örnek hasta Kaan, Selin Kaya, 12 Kasım.
 - Ne zaman: Günlük liste incelenir.
-- O zaman: Ece ve Kaan'ın kayıtları birlikte görünür; işlem düğmesi yoktur (AC-04).
+- O zaman: Ece ve Kaan'ın kayıtları birlikte görünür; işlem düğmesi yoktur (AC-04a).
 - Alternatif / reddedilen işlem: Hasta rolünde yalnız kendi kayıtları görünür (G-06).
 
 ## Görevler
