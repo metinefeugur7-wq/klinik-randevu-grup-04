@@ -22,7 +22,7 @@ Sistem, Resepsiyon ve Doktor rollerinde seçili doktor ve tarih için bekleyen, 
 - Verilen: Resepsiyon, Deniz Arı, 13 Kasım.
 - Ne zaman: B3 incelenir.
 - O zaman: 1 bekleyen, 0 tamamlanan, 0 iptal, toplam 1 (AC-06).
-- Alternatif / reddedilen işlem: Hasta rolünde sayılar görünmez (AC-08).
+- Alternatif / reddedilen işlem: Hasta rolünde sayılar görünmez (AC-08a).
 
 ## Görevler
 
