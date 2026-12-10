@@ -1,9 +1,9 @@
 # 08 — Prototip gözlemleri
 
 Ekip: Grup 04 — İhsan Kart, Metin Efe Uğur, Ramazan Berat Koç  
-Tarayıcı: Chromium (otomatik tarayıcı), ekran 1280×900  
-İncelenen sürüm: Klinik Randevu v0.1 — birleşik 1–2. hafta başlangıç paketi  
-Gözlem tarihi: 19.11.2026  
+Tarayıcı: G-01–G-10 Chromium (otomatik tarayıcı, yapay zekâ destekli), ekran 1280×900 · G-11 İhsan Kart'ın kendi tarayıcısı  
+İncelenen sürüm: Klinik Randevu v0.1 — birleşik 1–2. hafta başlangıç paketi (G-11 için sürüm notuna bakın)  
+Gözlem tarihi: 19.11.2026 (G-01–G-10) · 10.12.2026 (G-11, M-01)  
 Başlamadan örnek veri sıfırlandı mı? **Evet.** "Örnek veriyi sıfırla" düğmesine basıldı, onay penceresinde Tamam seçildi.  
 Ekran görüntüleri: `kanit/` klasöründe, her satırda dosya adıyla belirtildi.
 
@@ -29,6 +29,7 @@ Hasta / Ece Yılmaz / Deniz Arı / 12.11.2030 açıldı. B1'de 09:00 ve 10:00 Do
 | G-08 | Resepsiyon / Kaan Demir / Selin Kaya / 12.11.2030 | Resepsiyon rolüne geçildi. Liste ve toplamlar incelendi. | Üç kayıt görünmeli. Hiçbir kayıtta İptal et veya Tamamlandı düğmesi olmamalı. Toplamlar 0/2/1/3 olmalı. | Üç kayıt durum etiketleriyle görünüyor, işlem düğmesi yok. Toplamlar 0/2/1/3, doktor görünümüyle aynı. Hasta seçimi Kaan olduğu hâlde Ece'nin R005 kaydı da listede. | B2, B3 | Resepsiyonda hasta seçimi listeyi daraltmıyor. Kanıt: `G08-resepsiyon-liste.png` |
 | G-09 | Resepsiyon / Kaan Demir / Deniz Arı / 13.11.2030 | Doktor Deniz Arı, tarih 13 Kasım seçildi. | Yalnız o güne ait R007 görünmeli. 10:30 Dolu olmalı. Toplamlar 1/0/0/1 olmalı. | Listede yalnız R007 / Kaan / 10:30 / Bekliyor. 10:30 Dolu, diğer saatler Uygun. Toplamlar 1/0/0/1. | B1, B2, B3 | Liste ve toplamlar yalnız seçili doktor + tarih için. Kanıt: `G09-deniz-13kasim.png` |
 | G-10 | Resepsiyon → yenileme → Resepsiyon / Selin Kaya / 12.11.2030 | Sayfa yenilendi. Açılışta görülen durum not edildi. Ardından yeniden Resepsiyon ve Selin Kaya seçildi. | Randevu kayıtları korunmalı. Rol ve seçimler başlangıç değerine dönebilir. | Açılışta rol Hasta / Ece / Deniz Arı / 12 Kasım'a döndü. Yeniden Resepsiyon + Selin Kaya seçilince R005 Tamamlandı, R006 Tamamlandı, R008 İptal edildi görünüyor. Toplamlar 0/2/1/3, yenileme öncesiyle aynı. Altta "Kaydetme: Bu tarayıcıda yerel kayıt." yazıyor. | Tüm sayfa, kaydetme açıklaması | Aynı dosya ve tarayıcıda kayıtlar korundu. Rol seçiminin sıfırlanması veri kaybı değil. Kanıt: `G10-yenileme.png` |
+| G-11 | Hasta / Ece Yılmaz / Selin Kaya / 12.11.2030 (sonra Resepsiyon) | Gözlemi yapan: **İhsan Kart**, 10.12.2026. Veri sıfırlandı. Hasta rolünde Ece, Selin Kaya seçildi; 13:00 seçilip "Randevuyu onayla"ya basıldı. Ardından Resepsiyon rolüne geçilip toplamlar okundu. | Ece adına Bekliyor kayıt Randevularım'da görünmeli. 13:00 Dolu olmalı. Toplamlar 2/1/0/3 olmalı. | "R008 oluşturuldu: Ece Yılmaz, 12 Kasım 2030 saat 13:00" bildirimi çıktı. Randevularım'da R005 (09:30) ve R008 (13:00) Bekliyor. 13:00 Dolu. Resepsiyonda R005, R006, R008 listelendi; toplamlar 2 bekleyen / 1 tamamlanan / 0 iptal / 3 toplam. | B1, B2, B3, bildirim | **Hasta rolünün** randevu oluşturması ayrı gözlemle doğrulandı (AC-09). Sürüm notu: 3. hafta çalışma kopyasındaki `index.html` kullanıldı; randevu oluşturma kodu v0.1 ile aynı. Kanıt: `G11a-hasta-ece-1300-olusturdu.jpg`, `G11b-resepsiyon-toplamlar.jpg` |
 
 ## Kayıt davranışı
 
