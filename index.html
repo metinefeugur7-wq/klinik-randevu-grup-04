@@ -36,6 +36,15 @@
 
     <div class="status" id="notice" data-tone="info" role="status" aria-live="polite" aria-atomic="true"><span class="status-symbol" aria-hidden="true">i</span><span id="notice-text">Hazır. Uygun bir saat seçerek incelemeye başlayabilirsiniz.</span></div>
 
+    <section class="panel" id="cancel-rules" aria-labelledby="cancel-rules-title" style="margin-bottom:20px">
+      <div class="panel-body">
+        <h2 id="cancel-rules-title" style="font-size:18px;margin-bottom:8px">Randevu iptali nasıl çalışır?</h2>
+        <p>Hasta rolünde yalnız <strong>size ait</strong> ve <strong>Bekliyor</strong> durumundaki randevuyu iptal edebilirsiniz. <strong>Tamamlandı</strong> veya <strong>İptal edildi</strong> durumundaki randevular iptal edilemez.</p>
+        <p>İptal edilen randevu silinmez; listede <strong>İptal edildi</strong> olarak kalır. Aynı doktor, tarih ve saatte başka etkin randevu yoksa o saat yeniden <strong>Uygun</strong> olur.</p>
+        <p>İptal penceresinde <strong>Tamam</strong> randevuyu iptal eder. <strong>İptal</strong> ise işlemden vazgeçer; randevunuz değişmeden <strong>Bekliyor</strong> olarak kalır.</p>
+      </div>
+    </section>
+
     <div class="main-grid">
       <section class="panel" aria-labelledby="slots-title">
         <div class="panel-head"><span class="section-id">B1</span><div><h2 id="slots-title">Uygun saatler</h2><p id="slots-subtitle">Seçili doktor ve tarih · FR-01 / FR-02</p></div></div>
@@ -254,9 +263,15 @@
     function cancelAppointment(id) {
       const appointment = data.appointments.find(a => a.id === id);
       if (!appointment || !canCancel(appointment)) { notify('Yalnız Hasta rolünde, kendi Bekliyor durumundaki randevunuzu iptal edebilirsiniz.','error'); return false; }
-      if (!window.confirm(appointment.id + ' — ' + dateLabel(appointment.date) + ' saat ' + appointment.time + ' randevusu iptal edilsin mi?')) return false;
+      const confirmed = window.confirm(
+        appointment.id + ' — ' + PATIENTS[appointment.patientId] + ', ' + dateLabel(appointment.date) + ' saat ' + appointment.time + '\n\n' +
+        'Tamam: Randevu iptal edilir. Kayıt silinmez, listede "İptal edildi" olarak kalır.\n' +
+        'İptal: İşlemden vazgeçilir. Randevunuz Bekliyor olarak kalır.\n\n' +
+        'Bu randevuyu iptal etmek istiyor musunuz?'
+      );
+      if (!confirmed) { notify(appointment.id + ' iptal edilmedi. Randevunuz Bekliyor durumunda kalmaya devam ediyor.','info'); return false; }
       appointment.status = 'cancelled'; saveData(); render();
-      notify(appointment.id + ' iptal edildi. İlgili saat yeniden uygun. İptal kaydı geçmişte görünmeye devam eder.','success'); return true;
+      notify(appointment.id + ' iptal edildi ve listede kalıyor. Aynı doktor ve saatte başka etkin randevu yoksa saat yeniden uygun olur.','success'); return true;
     }
 
     function completeAppointment(id) {
