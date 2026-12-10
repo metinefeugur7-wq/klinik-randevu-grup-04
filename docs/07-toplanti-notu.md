@@ -1,7 +1,7 @@
 # 07 — Kısa ekip toplantısı
 
 Ekip: Grup 04 — İhsan Kart, Metin Efe Uğur, Ramazan Berat Koç  
-Sürüm: 0.3 — toplantı sonucu eklendi  
+Sürüm: 0.4 — 3. hafta başlangıç toplantısı eklendi  
 Durum: **Toplantı yapıldı.** Altı karar önerisinin tamamı kabul edildi; ek konu görüşülmedi.
 
 Tarih ve süre: 19.11.2026 · 15 dk  
@@ -33,6 +33,19 @@ Toplantıda her satır okundu; sonuç son sütunda.
 | K-04 | Her belge değişikliğini kendi dalında yapmak, `main`'e yalnız incelenmiş PR ile almak. | RSK-03, RSK-05 | 05, 09 | İhsan Kart | Her PR'de | Kabul |
 | K-05 | Her deneme öncesi örnek veriyi sıfırlamak, ekran görüntülerini `kanit/` klasöründe tutmak. | RSK-02 | 08 | Ramazan Berat Koç | Her denemede | Kabul |
 | K-06 | Görevleri 09'daki gibi dağıtıp bir sonraki oturumda döndürmek. | Herkes her işi öğrensin. | 09 | İhsan Kart | Sonraki oturum | Kabul |
+
+## 3. hafta başlangıç toplantısı (10.12.2026)
+
+Biçim: WhatsApp sesli görüşmesi. Katılanlar: İhsan Kart, Metin Efe Uğur, Ramazan Berat Koç. Karar tablosu 18:32'de kabul edildi.
+
+| No | Karar | Sorumlu |
+|---|---|---|
+| K-H3-1 | Kapasite 8 puan olarak alındı. | Üç üye |
+| K-H3-2 | H3-01, H3-02 ve H3-03 işleri seçildi. | Üç üye |
+| K-H3-3 | Görevler rehberdeki dağılıma göre paylaşıldı. | Üç üye |
+| K-H3-4 | Herkes işini kendi hesabından yapar ve gerçek saatleri yazar. | Üç üye |
+
+Bu bölüm 10.12.2026 tarihinde Ramazan Berat Koç tarafından Claude (yapay zekâ asistanı) yardımıyla yazıldı. Karar sayıları ve saat, toplantı sonrası konuşmadan alındı. Önceki toplantı kayıtları (19.11.2026) değiştirilmedi.
 
 ## Açık sorular
 
