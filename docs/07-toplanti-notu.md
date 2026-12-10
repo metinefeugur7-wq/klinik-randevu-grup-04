@@ -45,7 +45,7 @@ Biçim: WhatsApp sesli görüşmesi. Katılanlar: İhsan Kart, Metin Efe Uğur, 
 | K-H3-3 | Görevler rehberdeki dağılıma göre paylaşıldı. | Üç üye |
 | K-H3-4 | Herkes işini kendi hesabından yapar ve gerçek saatleri yazar. | Üç üye |
 
-Bu bölüm 10.12.2026 tarihinde Ramazan Berat Koç tarafından Claude (yapay zekâ asistanı) yardımıyla yazıldı. Karar sayıları ve saat, toplantı sonrası konuşmadan alındı. Önceki toplantı kayıtları (19.11.2026) değiştirilmedi.
+Bu bölüm Claude (yapay zekâ asistanı) yardımıyla yazıldı; Ramazan onayladı.
 
 ## Açık sorular
 
