@@ -1,0 +1,66 @@
+{
+ "tarih": "10.12.2026 18:45",
+ "tarayici": "Chromium 157.0.8103.78 (Playwright, headless)",
+ "sonuclar": [
+  {
+   "test": "T01",
+   "kabul": "H3-AC01, H3-AC02",
+   "baslangic": "Hasta / Ece / Deniz Arı / 12.11.2030, veri sıfırlandı",
+   "islem": "Ana açıklama okundu (pencere açılmadan)",
+   "beklenen": "Kendi+Bekliyor koşulu, Tamamlandı/İptal edildi yasağı, kaydın silinmemesi, koşullu saat, Tamam/İptal anlamı görünür",
+   "gercek": "Eksik ifade: yok",
+   "durum": "Geçti",
+   "kanit": "H3-T01-aciklama.png"
+  },
+  {
+   "test": "T02",
+   "kabul": "H3-AC04 (a), ALT-01",
+   "baslangic": "Hasta / Ece / Deniz Arı; R001 09:00 Bekliyor; toplamlar 2/1/1/4",
+   "islem": "İptal et → pencerede İptal",
+   "beklenen": "R001 Bekliyor, 09:00 Dolu, 'iptal edilmedi' mesajı, toplamlar değişmez",
+   "gercek": "R001 Bekliyor, 09:00 Dolu; mesaj: \"R001 iptal edilmedi. Randevunuz Bekliyor durumunda kalmaya devam ediyor.\"; toplamlar 2/1/1/4 → 2/1/1/4",
+   "durum": "Geçti",
+   "kanit": "H3-T02-vazgec.png"
+  },
+  {
+   "test": "T03",
+   "kabul": "H3-AC03, H3-AC04 (b), AC-03",
+   "baslangic": "Aynı başlangıç (ayrı, taze veri); toplamlar 2/1/1/4",
+   "islem": "İptal et → pencerede Tamam",
+   "beklenen": "Pencerede kimlik/hasta/saat ve Tamam/İptal anlamı; R001 İptal edildi listede; 09:00 Uygun; toplam kayıt değişmez",
+   "gercek": "Pencere: \"R001 — Ece Yılmaz, 12 Kasım 2030 saat 09:00\n\nTamam: Randevu iptal edilir. Kayıt silinmez, listede \"İptal edildi\" olarak kalır.\nİptal: İşlemden vazgeçilir. Randevunuz Bekliyor olarak kalır.\n\nBu randevuyu iptal etmek istiyor musunuz?\"; R001 İptal edildi, 09:00 Uygun; toplamlar 2/1/1/4 → 1/1/2/4",
+   "durum": "Geçti",
+   "kanit": "H3-T03-onayli-iptal.png"
+  },
+  {
+   "test": "T04",
+   "kabul": "H3-AC05",
+   "baslangic": "Hasta / Ece / Deniz Arı; R003 11:00 Tamamlandı",
+   "islem": "R003 satırı, 11:00 ve açıklama incelendi",
+   "beklenen": "R003'te İptal et yok; 11:00 Kapalı; açıklamada Tamamlandı yasağı",
+   "gercek": "R003 Tamamlandı, iptal düğmesi sayısı 0; 11:00 Kapalı",
+   "durum": "Geçti",
+   "kanit": "H3-T04-tamamlandi.png"
+  },
+  {
+   "test": "T05",
+   "kabul": "H3-AC06, FR-03",
+   "baslangic": "Hasta / Kaan / Deniz Arı / 12.11.2030",
+   "islem": "Hasta Kaan seçildi",
+   "beklenen": "Yalnız Kaan'ın R002 ve R004 kayıtları; Ece'nin kayıtları yok",
+   "gercek": "Listelenen: R002, R004",
+   "durum": "Geçti",
+   "kanit": "H3-T05-hasta-filtresi.png"
+  },
+  {
+   "test": "T06",
+   "kabul": "H3-AC04, FR-06",
+   "baslangic": "Ece / Deniz Arı / 12.11.2030, taze veri; 09:30 Uygun",
+   "islem": "R008 oluşturuldu → vazgeçildi → iptal onaylandı; her adımdan sonra Resepsiyon toplamları",
+   "beklenen": "2/1/1/4 → 3/1/1/5 → 3/1/1/5 → 2/1/2/5",
+   "gercek": "2/1/1/4 → 3/1/1/5 → 3/1/1/5 → 2/1/2/5",
+   "durum": "Geçti",
+   "kanit": "H3-T06-sayilar.png"
+  }
+ ]
+}
