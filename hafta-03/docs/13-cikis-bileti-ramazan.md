@@ -3,7 +3,7 @@
 Öğrenci: Ramazan Berat Koç (24118036)  
 Tarih: 10.12.2026  
 Kabul edilen H3 sürümü: `main` **11645ac** (PR #20 birleşmesi)  
-Yardım beyanı: Yanıtlar Ramazan'ın kendi kısa notlarına ve gün içinde yaşadıklarına dayanır. Claude (yapay zekâ asistanı) bu notları akademik dile çevirdi ve genişletti; içerik Ramazan tarafından onaylandı. Testler ve Ramazan adına yapılan incelemeler asistan aracılığıyla Ramazan'ın hesabından yürütüldü.
+Yardım beyanı: Claude (yapay zekâ asistanı) yardımıyla yazıldı; içerik Ramazan'ın notlarına dayanır ve onun tarafından onaylandı.
 
 ## 1. Bu hafta ne öğrendim?
 
