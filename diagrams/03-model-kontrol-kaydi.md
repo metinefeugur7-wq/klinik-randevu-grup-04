@@ -4,7 +4,7 @@ Ekip: Grup 04 — İhsan Kart, Metin Efe Uğur, Ramazan Berat Koç
 Tarih: 10.12.2026  
 Sorumlu: Ramazan Berat Koç · İnceleyen: Metin Efe Uğur  
 Kontrol edilen sürüm: `main` — 401e82e (PR #12 birleşmesi)  
-Yardım beyanı: Kontrol, Claude (yapay zekâ asistanı) yardımıyla yapıldı. Asistan dosyaları diagrams.net görüntüleyicisinde açtı ve karşılaştırmayı hazırladı. Ramazan sonuçları okudu ve onayladı.
+Yardım beyanı: Kontrol Claude (yapay zekâ asistanı) yardımıyla yapıldı; Ramazan onayladı.
 
 ## 1. Yeniden açma
 
