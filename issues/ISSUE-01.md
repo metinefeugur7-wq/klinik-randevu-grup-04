@@ -22,7 +22,7 @@ Sistem, seçili doktor ve tarihin 10 sabit saatini Uygun / Dolu / Kapalı olarak
 - Verilen: Hasta rolü, veri sıfırlanmış, Deniz Arı, 12 Kasım.
 - Ne zaman: Doktor Selin Kaya seçilir.
 - O zaman: 09:30 Dolu, 11:00 Kapalı, diğer sekiz saat Uygun (AC-01).
-- Alternatif / reddedilen işlem: Doktor rolünde saatler seçilemez (AC-08).
+- Alternatif / reddedilen işlem: Doktor rolünde saatler seçilemez (AC-08b).
 
 ## Görevler
 
