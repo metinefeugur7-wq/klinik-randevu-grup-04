@@ -2,8 +2,8 @@
 
 Ekip: Grup 04 — İhsan Kart, Metin Efe Uğur, Ramazan Berat Koç  
 Tarih: 19.11.2026  
-Sürüm: 0.2 — rol bazında kabul satırları ayrıldı (M-01, İhsan Kart, 10.12.2026)  
-Hazırlayan: Metin Efe Uğur (0.1) · İhsan Kart (0.2 değişikliği) · İnceleyen: Ramazan Berat Koç (0.2 değişikliği için M-01 PR incelemesinde)  
+Sürüm: 0.3 — AC-NFR-01/02 ölçüm koşulları netleştirildi (M-02) · 0.2 — rol bazında kabul satırları ayrıldı (M-01)  
+Hazırlayan: Metin Efe Uğur (0.1, 0.3) · İhsan Kart (0.2 değişikliği) · İnceleyen: Ramazan Berat Koç (0.2: PR #19; 0.3: M-02 PR'ında bütün içerik)  
 İncelenen prototip: Klinik Randevu v0.1  
 Durum: AC-01–AC-09 ve ALT-01 yazıldı ve gözlemlerle karşılaştırıldı (G-01–G-10: 19.11.2026; G-11: 10.12.2026). Kalite kontrolleri (AC-NFR-01–03) planlandı, uygulanmadı.
 
@@ -42,11 +42,11 @@ Her satırda **rol**, başlangıç, işlem, beklenen ve **gerçek sonuç** ayrı
 
 ### AC-NFR-01 — İptal ve vazgeçme görevleri (NFR-01)
 
-- **Katılımcı:** Prototipi daha önce kullanmamış 4 kişi (gerekirse başka gruplardan). Bir kişinin dört denemesi dört katılımcı sayılmaz.
+- **Katılımcı:** Prototipi daha önce kullanmamış **4 gerçek katılımcı** (gerekirse başka gruplardan). Bir kişinin dört denemesi dört katılımcı sayılmaz.
 - **Hazırlık:** Her görev için Kaan / Selin Kaya / 12 Kasım'da ayrı Bekliyor kayıt açılır.
 - **Okunacak görevler:** (1) "14:00'teki randevunuzu iptal edin." (2) "13:30'daki randevunuzu iptal etmeye başlayın, sonra vazgeçip randevuyu koruyun."
 - **Kayıt:** süre (sn), doğru/yanlış, yardım istedi mi?
-- **Başarı:** En az 3/4 katılımcı iki görevi de doğru, yardımsız ve her biri ≤ 60 sn yapar.
+- **Başarı:** En az 3/4 katılımcı iki görevi de doğru, yardımsız ve **her görevi en çok 60 saniyede** yapar (03'teki NFR-01 ile aynı ifade).
 
 | Katılımcı | Görev 1 süre / doğru / yardım | Görev 2 süre / doğru / yardım | Başarılı mı? |
 |---|---|---|---|
@@ -57,14 +57,30 @@ Her satırda **rol**, başlangıç, işlem, beklenen ve **gerçek sonuç** ayrı
 
 ### AC-NFR-02 — Doktor değişiminde yanıt süresi (NFR-02)
 
-- **Ortam:** Bilgisayar [ ], işletim sistemi [ ], tarayıcı ve sürüm [ ], ekran kaydı programı ve kare hızı [ ].
-- **Adım:** Resepsiyon, 12 Kasım. Deniz Arı ↔ Selin Kaya arasında 10 değişiklik yapılır, ekran kaydedilir.
-- **Doğruluk referansı:** Deniz Arı'da 09:00 ve 10:00 Dolu, 11:00 Kapalı. Selin Kaya'da 09:30 ve 11:00 durumları G-08'deki gibi.
-- **Başarı:** 10/10 denemede üç alan da ≤ 1 sn içinde doğru içeriği gösterir.
+| Kayıt alanı | Doldurulacak |
+|---|---|
+| Ölçülen kod sürümü (commit SHA) | [ ] |
+| Ölçümü yapan / tarih | [ ] |
+| Bilgisayar, işletim sistemi | [ ] |
+| Tarayıcı ve sürüm | [ ] |
+| Ekran kaydı programı ve kare hızı | [ ] (süre en küçük kare aralığına yuvarlanır) |
+| Veri durumu | "Örnek veriyi sıfırla" sonrası başlangıç verisi; ölçümden önce başka işlem yapılmaz |
+
+- **Adım:** Resepsiyon, 12 Kasım. Deniz Arı ↔ Selin Kaya arasında 10 değişiklik yapılır (5 gidiş, 5 dönüş), ekran kaydedilir.
+- **Süre başlangıcı:** Doktor listesinde yeni değerin seçildiği kare. **Süre bitişi:** B1, B2 ve B3'ün üçünün de yeni doktora ait içeriği gösterdiği ilk kare.
+- **Süre sınırı:** ≤ 1,0 sn. 1,0 sn'yi aşan bir deneme **Başarısız** sayılır.
+- **Ekran doğruluğu referansı (başlangıç verisi):**
+  - Deniz Arı / 12 Kasım: B1'de 09:00 ve 10:00 Dolu, 11:00 Kapalı. B2'de R001–R004. B3: 2/1/1/4.
+  - Selin Kaya / 12 Kasım: B1'de 09:30 Dolu, 11:00 Kapalı. B2'de R005, R006. B3: 1/1/0/2.
+- **Başarı:** 10/10 denemede hem süre ≤ 1,0 sn hem üç alan doğru.
 
 | Deneme | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Yön (D→S / S→D) | D→S | S→D | D→S | S→D | D→S | S→D | D→S | S→D | D→S | S→D |
 | Süre (sn) | | | | | | | | | | |
+| B1/B2/B3 doğru mu? | | | | | | | | | | |
+
+Durum: **Ölçülmedi.**
 
 ### AC-NFR-03 — Klavyeyle dört görev (NFR-03)
 

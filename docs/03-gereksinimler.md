@@ -2,8 +2,8 @@
 
 Ekip: Grup 04 — İhsan Kart, Metin Efe Uğur, Ramazan Berat Koç  
 Tarih: 19.11.2026  
-Sürüm: 0.1  
-Hazırlayan: Metin Efe Uğur · İnceleyen: Ramazan Berat Koç (inceleme henüz yapılmadı)
+Sürüm: 0.2 — NFR-01 ve NFR-02 ölçüm koşulları netleştirildi (M-02, 10.12.2026)  
+Hazırlayan: Metin Efe Uğur · İnceleyen: Ramazan Berat Koç — 0.2 sürümünün **bütün içeriği** M-02 PR incelemesinde gözden geçirildi. (0.1 sürümünde yalnız issue numarası eklemeleri incelenmişti: PR #7–#9.)
 İlgili issue: #3, #4
 Durum: Taslak. İşlevsel gereksinimlerin dayanağı gözlemlerimiz. Kalite hedefleri ölçülmedi.
 
@@ -44,8 +44,8 @@ Bu sayılar ekibin önerdiği **hedeflerdir**, ölçülmüş sonuç değildir.
 
 | Kimlik | Konu | Ölçülebilir hedef | Ölçüm koşulu | Durum |
 |---|---|---|---|---|
-| NFR-01 | Kullanılabilirlik | Daha önce prototipi kullanmamış 4 kişiden en az 3'ü, "bekleyen randevuyu iptal et" ve "iptali başlat ama vazgeç" görevlerinin ikisini de yardımsız, doğru ve her biri 60 saniyenin altında yapmalı. | Hasta rolü, Ece Yılmaz, Selin Kaya, 12 Kasım. Her görev için ayrı Bekliyor kayıt. Gözlemci hangi düğmeye basılacağını söylemez. | Ölçülmedi |
-| NFR-02 | Yanıt süresi | Resepsiyon rolünde doktor seçimi değişince B1, B2 ve B3'ün üçü de yeni doktora ait doğru içeriği en geç 1 saniyede göstermeli. 10 denemenin 10'u bu sınırı sağlamalı. | Aynı bilgisayar ve tarayıcı, tek sekme, en fazla 20 kayıt, 12 Kasım, Deniz Arı ↔ Selin Kaya. Ekran kaydı ile ölçülür. | Ölçülmedi |
+| NFR-01 | Kullanılabilirlik | Prototipi daha önce kullanmamış **4 gerçek katılımcıdan en az 3'ü**, "bekleyen randevuyu iptal et" ve "iptali başlat ama vazgeç" görevlerinin ikisini de yardımsız ve doğru yapmalı. **Her görev en çok 60 saniye** sürmeli. Aynı kişinin tekrar denemesi ayrı katılımcı sayılmaz. | Hasta rolü, Ece Yılmaz, Selin Kaya, 12 Kasım. Her görev için ayrı Bekliyor kayıt. Gözlemci hangi düğmeye basılacağını söylemez. Süre, görev okunduktan sonra başlar, kayıt durumu değişince biter. | Ölçülmedi |
+| NFR-02 | Yanıt süresi | Resepsiyon rolünde doktor seçimi değişince B1, B2 ve B3'ün üçü de yeni doktora ait **doğru içeriği en geç 1 saniyede** göstermeli. **10 denemenin 10'u** hem süre hem doğruluk koşulunu sağlamalı. | Ölçülen kod sürümü **commit SHA ile** yazılır. Veri durumu: "Örnek veriyi sıfırla" sonrası başlangıç verisi (en fazla 20 kayıt). Aynı bilgisayar ve tarayıcı, tek sekme, 12 Kasım, Deniz Arı ↔ Selin Kaya. Ekran kaydı ile ölçülür. Ayrıntı: `04` AC-NFR-02. | Ölçülmedi |
 | NFR-03 | Klavyeyle kullanım | Randevu oluşturma, iptal, iptalden vazgeçme ve tamamlama görevleri yalnız klavye (Tab, Shift+Tab, Enter, Boşluk) ile yapılabilmeli. Odaklanan öğe her an görünür olmalı. | Aynı tarayıcı, örnek veriler, onay penceresi dahil. | Ölçülmedi |
 
 **Belirsiz ifadeyi düzeltme örneği:** "Sistem hızlı olmalı" ifadesi hangi işlem, ne kadar süre ve hangi ortam olduğunu söylemiyor. Bu yüzden ölçülemez. Bunu NFR-02'deki gibi rol, işlem, süre sınırı, deneme sayısı ve ölçüm yöntemiyle yazdık.
