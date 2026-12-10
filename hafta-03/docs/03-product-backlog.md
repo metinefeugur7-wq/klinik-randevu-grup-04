@@ -32,4 +32,4 @@ Puan, işlerin birbirine göre büyüklüğünü gösteren ekip tahminidir. Saat
 
 ## GitHub bağlantıları
 
-H3-01, H3-02 ve H3-03 için gerçek Issue'lar açılınca numaraları buraya yazılacak: [açılınca doldurulacak]. H3-04–H3-06 için Issue açılmadı.
+Gerçek Issue'lar: H3-01 = #15, H3-02 = #16, H3-03 = #17. H3-04–H3-06 için Issue açılmadı.
