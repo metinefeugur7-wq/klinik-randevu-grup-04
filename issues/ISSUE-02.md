@@ -22,7 +22,7 @@ Sistem, Hasta veya Resepsiyon rolünde Uygun saat seçilip onaylanınca seçili 
 - Verilen: Resepsiyon, Kaan, Selin Kaya, 12 Kasım; 14:00 Uygun.
 - Ne zaman: 14:00 seçilip onaylanır.
 - O zaman: Kaan adına Bekliyor kayıt; 14:00 Dolu; toplamlar 2/1/0/3 (AC-02).
-- Alternatif / reddedilen işlem: Dolu saate tıklanınca kayıt oluşmaz (AC-07); Doktor rolünde onay düğmesi pasif (AC-08).
+- Alternatif / reddedilen işlem: Dolu saate tıklanınca kayıt oluşmaz (AC-07); Doktor rolünde onay düğmesi pasif (AC-08b).
 
 ## Görevler
 
