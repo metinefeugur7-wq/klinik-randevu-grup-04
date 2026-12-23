@@ -29,10 +29,10 @@ Yapay zekâ kullanımı: Bu kayıt, Metin'in mesajlarından Claude yardımıyla 
 
 Aşağıdaki maddeler grup tarafından işaretlenecektir.
 
-- [ ] Gerçek çakışmayı ve iki katkıyı gösterdik.
-- [ ] Eski etiketi taşımadan yeni sürümü kaydettik.
-- [ ] Hotfix iki gerekli hedefte hem geçmişte hem son içerikte var.
-- [ ] Test sayıları, ölçülmemiş NFR ve insan kabulünü ayırdık.
+- [x] Gerçek çakışmayı ve iki katkıyı gösterdik.
+- [x] Eski etiketi taşımadan yeni sürümü kaydettik.
+- [x] Hotfix iki gerekli hedefte hem geçmişte hem son içerikte var.
+- [x] Test sayıları, ölçülmemiş NFR ve insan kabulünü ayırdık.
 - [ ] Diğer grup paketi açıp geçmişi ve uygulamayı doğruladı. (Yapılmamıştır.)
 
 Yapay zekâ kullanımı: Bu form Claude yardımıyla doldurulmuştur.
