@@ -26,6 +26,17 @@
     $('notice-text').textContent = message;
   }
 
+  // NFR-03: yeniden çizim sonrası klavye odağı body öğesine düşmesin.
+  function focusFirst(...selectors) {
+    for (const selector of selectors) {
+      const element = document.querySelector(selector);
+      if (element && !element.disabled) {
+        element.focus();
+        return;
+      }
+    }
+  }
+
   function renderStorage() {
     const status = service.storageStatus();
     $('storage-label').textContent = status.persistent
@@ -103,7 +114,10 @@
       fragment.append(button);
     });
 
+    const focused = document.activeElement;
+    const focusedTime = focused && $('slots').contains(focused) ? focused.dataset.time : null;
     $('slots').replaceChildren(fragment);
+    if (focusedTime) focusFirst('#slots button[data-time="' + focusedTime + '"]');
 
     if (state.selectedTime && service.occupiedAt(state, state.selectedTime)) {
       state.selectedTime = null;
@@ -253,6 +267,7 @@
 
     state.selectedTime = null;
     render();
+    focusFirst('#slots button[data-time]:not(:disabled)', '#date-select');
     const a = result.appointment;
     notify(
       a.id +
@@ -305,6 +320,11 @@
 
     const result = service.cancel(id, state);
     render();
+    focusFirst(
+      '#slots button[data-time="' + target.time + '"]:not(:disabled)',
+      '#appointments button[data-action]',
+      '#date-select'
+    );
 
     if (!result.ok) {
       notify(
@@ -330,6 +350,7 @@
   function completeAppointment(id) {
     const result = service.complete(id, state);
     render();
+    focusFirst('#appointments button[data-action]', '#date-select');
 
     if (!result.ok) {
       notify(
