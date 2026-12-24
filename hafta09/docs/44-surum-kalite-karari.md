@@ -19,3 +19,7 @@ Sürümler: uygulama kodu fb3eae7 sonrasında değişmemiştir (klinik deposu ma
 Panel sonucu klinik uygulamanın kalitesi yerine geçmez.
 
 Yapay zekâ kullanımı: Bu kayıt Claude yardımıyla hazırlanmıştır. Klavye denemesi yapay zekâ tarafından otomatik olarak yürütülmüştür.
+
+## 24.12.2026 eki
+
+Klavye odağı hatası PR #63 ile `main` dalında giderilmiştir (ca87053). İhsan Kart, 6f45929 sürümünde oluşturma, iptalden vazgeçme, iptal ve tamamlama işlemlerini yalnız klavyeyle deneyerek odağın göründüğünü bildirmiştir; tarayıcı sürümü kaydedilmemiştir. 0.3.0-rc.1 paketi bu düzeltmeyi içermediği için paket hakkındaki "Kaldı" sonucu ve "BEKLET" kararı geçerlidir.
