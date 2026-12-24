@@ -15,11 +15,11 @@
 | CI | klinik main e8c1aaa, koşu #32 başarılı; panel deposunda CI yoktur |
 | Planlanan ve gerçekleşen emek | Ölçülmedi (45) |
 | Yazar dışında inceleyen | Release ve hotfix: Metin; çakışma çözümü: Ramazan (43) |
-| NFR ve performans | NFR-01 ve NFR-02 ölçülmedi, NFR-03 kaldı; performans ölçülmedi |
+| NFR ve performans | NFR-01 ve NFR-02 ölçülmemiştir. NFR-03, 0.3.0-rc.1 paketinde kalmış, main dalında giderilmiştir (PR #63). Performans ölçülmemiştir. |
 | Yayın kararı | BEKLET; grup (44) |
 | Paket SHA-256, alıcı, sonuç | metin-h9.bundle c67b1baf…2497; Metin; 6/6 (43) |
 | 14 konu tablosu | 46 numaralı belge |
-| Sonraki görev ve sorumlusu | Klavye kullanımında odağın korunması. Sorumlu: İhsan Kart, inceleyen: Metin Efe Uğur. Çıktı: kod düzeltmesi ve test kaydı. Bitiş ölçütü: randevu oluşturma, iptal, iptalden vazgeçme ve tamamlama yalnız klavyeyle yapılırken odak kaybolmamalıdır. |
+| Sonraki görev ve sorumlusu | Klavye odağı düzeltmesi tamamlanmıştır (PR #63). Düzeltme Claude tarafından hazırlanmış, Metin Efe Uğur incelemiş, İhsan Kart elle denemiştir. |
 
 ## Klinik paketinin grup içi denemesi
 
